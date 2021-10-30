@@ -7,9 +7,12 @@ The 3rd version of the Arcane Quarters map has implemented both large-scale and 
 
 ## Feedback Report
 
-On 2021/10/26, I have conducted a third playtest with three different people from the previous playtests. 
+On 2021/10/26, I have conducted a third playtest with three different people from the previous playtests. Here are some key ratings:
 
-[Data visualization TBA]
+![](https://i.imgur.com/06aMh2K.png)
+![](https://i.imgur.com/ZoBl7dq.png)
+![](https://i.imgur.com/tdcGGj8.png)
+
 
 The positive feedback were the following:
 * The 1st floor was an interesting area where you can loop around players and provide different variations of attacking each other. Grenade launchers gave players a surprise factor!
