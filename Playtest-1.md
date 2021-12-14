@@ -1,10 +1,18 @@
 ## Playtest 1 Feedback and Plans for Improvement
 
-On 2021/10/12, I have conducted a playtest session with peers for my _Quake_ map. After the playtesting session, I asked the testers to fill out a survey for their feedback. Here is the data I have received:
+On 2021/10/12, I have conducted a playtest session with peers for my _Quake_ map. After the playtesting session, I asked the testers to fill out a survey for their feedback, primarily consisting of questions asking for a rating from 1-10. Here is the data I have received:
 
-![](https://i.imgur.com/4otez42.png)
+![](https://i.imgur.com/EVeNKJR.png)
 
-![](https://i.imgur.com/GoeUHNr.png)
+![](https://i.imgur.com/vstriBP.png)
+
+![](https://i.imgur.com/PZ2Y5Km.png)
+
+![](https://i.imgur.com/WECtCpH.png)
+
+![](https://i.imgur.com/A2T2Bum.png)
+
+![](https://i.imgur.com/O4WNdLJ.png)
 
 
 ***
