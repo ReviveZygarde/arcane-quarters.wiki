@@ -7,9 +7,11 @@ The following were added upon the 1st playtest:
 
 After these changed were implemented, I have then conducted a 2nd playtest wave on 2021/10/19. Here are the key results after the 2nd survey was given:
 
-![](https://i.imgur.com/LWkuVMI.png)
-![](https://i.imgur.com/IJYN6w7.png)
-![](https://i.imgur.com/MS0GRRJ.png)
+![](https://i.imgur.com/yG75dEs.png)
+
+![](https://i.imgur.com/yStYK5T.png)
+
+![](https://i.imgur.com/Hqb7mGM.png)
 
 ### Critical Issues and Addressing Them
 The most critical issues with the 2nd version of the map were the following:
