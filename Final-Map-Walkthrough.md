@@ -4,12 +4,6 @@ The Arcane Quarters map is ready for its 1.0 release! You can download it [from 
 
 ***
 
-Click the thumbnail for the Map Walkthrough video:
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/mPWgN8xUDQo/0.jpg)](https://www.youtube.com/watch?v=mPWgN8xUDQo)
-
-***
-
 Screenshots for Final map:
 
 ![](https://i.imgur.com/VLOkkpQ.png)
